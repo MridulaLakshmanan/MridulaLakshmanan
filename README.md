@@ -26,6 +26,7 @@
 - AI Resume Analyser(Worflow Automation)-n8n
 - AI Bias Detector
 - NetSage AI
+- Escape the Algorithm
 - SOLARIS 💫
 
 # ⏳ Currently Learning
