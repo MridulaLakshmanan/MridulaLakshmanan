@@ -24,7 +24,9 @@
 - AI Legal Guidance voicebot & Lawyer Marketplace
 - NFT Ticketing System – Blockchain-Based Smart Ticketing Platform
 - AI Resume Analyser(Worflow Automation)-n8n
-- AI Bias Detector 
+- AI Bias Detector
+- NetSage AI
+- SOLARIS 💫
 
 # ⏳ Currently Learning
 
